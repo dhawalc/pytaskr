@@ -1,0 +1,2 @@
+[console_scripts]
+pytaskr = pytaskr:main

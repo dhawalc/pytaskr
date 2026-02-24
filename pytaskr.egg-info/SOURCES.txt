@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+pytaskr/__init__.py
+pytaskr/cli.py
+pytaskr/main.py
+pytaskr/task_manager.py
+pytaskr.egg-info/PKG-INFO
+pytaskr.egg-info/SOURCES.txt
+pytaskr.egg-info/dependency_links.txt
+pytaskr.egg-info/entry_points.txt
+pytaskr.egg-info/top_level.txt
+tests/test_main.py
